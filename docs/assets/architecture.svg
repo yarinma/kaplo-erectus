@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="title desc">
+<title id="title">Kaplo-Erectus • Binary response architecture</title>
+<desc id="desc">A stream of Unicode text passes through a single inspection stage to one of two output channels.</desc>
+<defs>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#34455a"/></pattern>
+ <linearGradient id="bg"><stop stop-color="#08121f"/><stop offset="1" stop-color="#132840"/></linearGradient>
+</defs>
+<rect width="1120" height="320" rx="22" fill="url(#bg)"/>
+<rect x="520" width="600" height="320" fill="url(#grid)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<g fill="#61e9cf" font-size="14" font-weight="bold" letter-spacing="3">
+<text x="49" y="62">KAPLO  /  RESEARCH</text>
+</g>
+<text x="45" y="146" font-size="58" font-weight="bold" letter-spacing="-3" fill="#fff">Kaplo-Erectus</text>
+<text x="49" y="190" font-size="21" fill="#c1cfe1">Single-pass binary response engine</text>
+<path d="M50 233H450" stroke="#37465a"/>
+<g font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#b3c4d7">
+<text x="49" y="270">v2.0.0</text><text x="154" y="270">PYTHON 3.10+</text><text x="326" y="270">MIT LICENSE</text>
+</g>
+<g fill="none" stroke="#74e5cf" stroke-width="3">
+<path d="M577 160H738M854 160H890Q912 160 912 137V101Q912 84 931 84H998M890 160Q912 160 912 183V219Q912 236 931 236H998"/>
+<rect x="738" y="102" width="116" height="116" rx="21" fill="#112e3a"/>
+<rect x="754" y="118" width="84" height="84" rx="12" stroke-opacity=".3"/>
+<path d="M577 131V189M592 118V202M607 145V175M622 132V188M637 122V198M652 140V180M667 131V189" stroke-width="7" stroke-linecap="round"/>
+</g>
+<circle cx="998" cy="84" r="33" fill="#fe8368"/><circle cx="998" cy="236" r="33" fill="#72baff"/>
+<g font-weight="bold" text-anchor="middle" font-size="30" fill="#08121f"><text x="998" y="94">1</text><text x="998" y="246">0</text></g>
+<text x="796" y="169" font-weight="bold" text-anchor="middle" font-size="23" fill="#8dfbe1">Θ(n)</text>
+</g></svg>
